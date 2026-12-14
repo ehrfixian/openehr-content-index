@@ -1,0 +1,15 @@
+# Repositories to index although the topic search doesn't find them (they don't
+# carry the openehr-content or openehr-knowledge-resources topic).
+#
+# One link per line, on GitHub, GitLab or Codeberg. A plain repository link
+# indexes its default branch. A branch link indexes that branch, and a folder
+# link indexes only that folder:
+#
+#   https://github.com/owner/repo
+#   https://github.com/owner/repo/tree/develop
+#   https://gitlab.com/group/project/-/tree/main/templates
+#   https://codeberg.org/owner/repo/src/branch/main/archetypes
+#
+# Private repositories are skipped. Text after # is a comment.
+
+https://github.com/bgsi-registry/OpenEHR-registry-template
